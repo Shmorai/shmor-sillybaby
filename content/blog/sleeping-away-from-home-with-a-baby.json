@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "slug": "blog/sleeping-away-from-home-with-a-baby",
+  "type": "post",
+  "title": "Baby Sleep Away From Home: Travel Cot and Hotel Tips",
+  "description": "Christmas visits and holidays: how to keep your baby's sleep safe away from home, with travel cot, car seat, pram, bedding and room temperature tips.",
+  "eyebrow": "Sleep · safety",
+  "h1": "Sleeping away from home with a baby: travel cots, car seats and Christmas stays",
+  "intro": "Grandma's spare room, a hotel cot or a night at a friend's house: lots of families sleep away from home over the holidays. The safer sleep rules do not take a break. Here is what The Lullaby Trust advises for every nap and night, so the trip stays restful for everyone.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1458731909820-5850bdcaee0b",
+    "alt": "An empty white baby bassinet",
+    "credit": "freestocks",
+    "creditUrl": "https://unsplash.com/@freestocks"
+  },
+  "sections": [
+    {
+      "h2": "Same rules, every sleep",
+      "html": "<p>The Lullaby Trust says to follow safer sleep guidelines for <strong>every sleep, day and night</strong>, including naps, whether you are on holiday or visiting family. The basics are covered in our <a href=\"/sleep/safe-sleep/\">safe sleep guide</a>: a firm, flat, clear sleep space, baby on their back, nothing loose around them. Plan ahead: ring the hotel or host to ask what cot they provide.</p>"
+    },
+    {
+      "h2": "Checking a hotel cot or travel cot",
+      "html": "<p>The Trust advises that a hotel or borrowed cot should have a firm, flat, waterproof mattress that fits with no gaps between mattress and cot sides, a rigid base, no damage, and no cot bumpers or soft items. Travel cot mattresses are thinner, but are fine as a main sleep space if they are firm, flat, in good condition and meet British Safety Standards. Do not add folded blankets or a quilt for comfort, and only use a replacement mattress if the manufacturer approves it. Check the mattress has no rips or sagging, has a waterproof cover and has been cleaned, with fresh bedding. Bringing your own waterproof cover and antibacterial wipes can help.</p>"
+    },
+    {
+      "h2": "Car seats, prams and other surfaces",
+      "html": "<p>Car seats are for travel only. If your baby falls asleep on the journey, move them to a firm, flat surface as soon as you arrive. The Trust says to avoid sleep spaces that are not firm and flat, including pods, bouncers, swings, armchairs, sofas and car seats. A pram carrycot can be used for sleep only if the sleep surface is completely flat, the mattress is firm and waterproof with no raised edges, the hood can be pulled back, the apron can be removed, it meets British Safety Standards and the maker says it suits overnight sleep. Our guide to <a href=\"/safety/car-seats/\">car seats</a> covers travel safety.</p>"
+    },
+    {
+      "h2": "Bedding, temperature and bed-sharing",
+      "html": "<p>Skip duvets, quilts, pillows and weighted blankets, which can cause overheating. The Trust gives a room temperature of 16 to 20°C, with the cot away from radiators, windows and air conditioning. Check your baby by feeling their chest or the back of the neck, not hands or feet; if they are sweaty or clammy, they are too hot. See our <a href=\"/blog/tog-ratings-explained/\">TOG ratings guide</a> and <a href=\"/blog/winter-baby-care/\">winter baby care</a>.</p><p>A separate sleep space is the safest choice. If you do bed-share, the Trust says never to do so if the baby was born before 37 weeks or weighed under 2.5kg, if anyone in the bed smokes or has drunk alcohol or taken drowsy medication. Never fall asleep with a baby on a sofa or armchair.</p>"
+    },
+    {
+      "h2": "A quick packing list",
+      "html": "<ul><li>Your own travel cot (if you have one), with its instructions</li><li>Fitted sheets and a waterproof mattress cover</li><li>Baby sleeping bag or layers suited to the room temperature</li><li>A room thermometer</li></ul><p>Questions about your baby's sleep or health? Speak to your midwife, health visitor or GP, or call NHS 111 in the UK. In an emergency call 999 (UK), 911 (US) or 112 (EU).</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a travel cot safe for a baby to sleep in overnight?",
+      "a": "Yes, according to The Lullaby Trust, if the mattress is firm, flat, in good condition, fits well and meets British Safety Standards, and you follow the manufacturer's instructions."
+    },
+    {
+      "q": "Can my baby sleep in the car seat when we arrive?",
+      "a": "No. Car seats are for travel only. Move your baby to a firm, flat sleep surface as soon as you arrive."
+    },
+    {
+      "q": "What room temperature is best for a baby's sleep away from home?",
+      "a": "The Lullaby Trust gives 16 to 20°C. Check your baby's chest or neck for sweating rather than hands and feet."
+    },
+    {
+      "q": "Can I use a pram for my baby's sleep at a relative's house?",
+      "a": "Only a carrycot that is completely flat with a firm waterproof mattress and meets the Trust's checklist is suitable, and the maker must say it is fine for overnight sleep."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Lullaby Trust: Sleeping away from home with a baby",
+      "url": "https://lullabytrust.org.uk/baby-safety/travel-and-weather/safer-sleep-on-holiday/"
+    }
+  ],
+  "related": [
+    "sleep",
+    "blog/winter-baby-care",
+    "gear"
+  ],
+  "keywords": [
+    "baby sleep away from home",
+    "travel cot safety",
+    "hotel cot baby safe sleep",
+    "baby sleep on holiday",
+    "can baby sleep in car seat overnight",
+    "baby sleep at grandparents",
+    "safer sleep travel cot checklist",
+    "baby sleep christmas travel"
+  ],
+  "cardText": "Lullaby Trust advice on travel cots, hotel cots, car seats and prams for sleep away from home."
+}
