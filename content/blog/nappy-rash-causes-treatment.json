@@ -1,0 +1,84 @@
+{
+  "title": "Nappy Rash: Causes, Treatment and When to Get Help",
+  "description": "Nappy rash is common and usually treated at home. What causes it, how to soothe it, how to prevent it and when to see a pharmacist, GP or health visitor.",
+  "eyebrow": "Care · Skin",
+  "h1": "Nappy rash: what causes it, how to soothe it and when to see someone",
+  "intro": "Red, sore skin under the nappy is one of the most common baby complaints, and it is rarely your fault. The NHS says nappy rash can usually be treated at home. Here is what causes it, what helps, and the signs that mean it is time to ask a professional. This is general information, not medical advice.",
+  "cardText": "Red, sore bottom? What causes nappy rash, what helps at home and when to ask a pharmacist, GP or health visitor.",
+  "keywords": [
+    "nappy rash",
+    "nappy rash treatment",
+    "diaper rash",
+    "nappy rash causes",
+    "nappy rash cream",
+    "baby red sore bottom",
+    "nappy rash thrush",
+    "how to prevent nappy rash",
+    "diaper rash baby"
+  ],
+  "sections": [
+    {
+      "h2": "What nappy rash looks like",
+      "html": "<p>The NHS describes red or raw patches on the bottom or across the nappy area, spots or blisters, dry or scaly skin, and an itchy or painful bottom. Your baby may seem uncomfortable or distressed. On brown and black skin the redness can be harder to see, so look for other signs such as shiny, bumpy or dry patches and watch how your baby reacts when you clean them.</p>"
+    },
+    {
+      "h2": "Common causes",
+      "html": "<ul><li>Skin staying in contact with wee or poo for too long</li><li>Infrequent nappy changes or poor cleaning of the area</li><li>Friction from the nappy rubbing</li><li>Allergic reactions to soap, detergent or bubble bath</li><li>Irritation from fragranced wipes or wipes containing alcohol</li><li>Diarrhoea, or any condition that makes babies poo more often</li><li>Non-absorbent or non-breathable nappies</li><li>Some medicines, such as antibiotics or laxatives</li><li>Thrush, a fungal infection</li></ul>"
+    },
+    {
+      "h2": "How to treat it at home",
+      "html": "<ul><li><strong>Change nappies promptly</strong> when wet or dirty, and let the skin air out when you can.</li><li><strong>Clean gently</strong> with water or fragrance-free, alcohol-free wipes, and pat or gently rub the area dry.</li><li><strong>Bathe daily</strong>, but no more than twice a day, because over-washing can dry the skin.</li><li><strong>Use extra-absorbent nappies</strong> that fit well but are not too tight. With cloth nappies, use dry liners and change often.</li><li><strong>Ask a pharmacist</strong> about a nappy rash cream or medicine if your baby is uncomfortable. They may suggest a thin layer of barrier cream at each change.</li></ul><p>The NHS says to avoid soaps, baby lotion, bubble bath, talcum powder, antiseptic creams and plastic pants or nappy covers. Our <a href=\"/care/nappy-changing/\">nappy changing guide</a> and <a href=\"/care/bathing-your-baby/\">bathing guide</a> cover the routine.</p>"
+    },
+    {
+      "h2": "When to see a health visitor or GP",
+      "html": "<p>The NHS advises seeing a health visitor or GP if the rash does not go away, gets worse or spreads, if your baby has a high temperature, or if your baby seems very uncomfortable. A GP may prescribe a steroid cream or ointment for redness and soreness, an antifungal cream if they think it is thrush, or antibiotics if they suspect a bacterial infection. Do not use prescription creams unless a professional has advised it for your baby.</p><p>If you are worried your baby is unwell, call NHS 111 in the UK. In an emergency call 999 (UK), 911 (US) or 112 (EU). In the US, call your paediatrician's office.</p>"
+    },
+    {
+      "h2": "Keeping nappy rash away",
+      "html": "<p>Prevention mostly means the same steps as treatment: frequent changes, gentle cleaning, air time and a well-fitting, absorbent nappy. Nappy rash often shows up when a baby starts solids, has a tummy bug or is on antibiotics, because their poos change. If rashes keep coming back, tell your health visitor. You can note when they happen in our <a href=\"/baby-diary/\">baby diary</a>, which helps spot patterns.</p>"
+    },
+    {
+      "h2": "Tips for different nappies and skin tones",
+      "html": "<p>Cloth or disposable, the key is how long skin stays wet or in contact with poo. Check that the nappy size is right: a nappy that is too tight rubs, and one that is too loose can leak and leave skin damp. If your baby has brown or black skin, the NHS notes that spots and blisters can be harder to see, so run a clean finger gently over the area and notice any warmth, bumps or dry patches, and mention anything unusual to your health visitor. Try to give your baby some nappy-free time on a towel or changing mat, as air helps skin recover.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is nappy rash normal?",
+      "a": "Yes. The NHS says it is common in babies and can usually be treated at home."
+    },
+    {
+      "q": "Should I use talcum powder on nappy rash?",
+      "a": "No. The NHS advises avoiding talcum powder, as well as soaps, baby lotion, bubble bath and antiseptic creams."
+    },
+    {
+      "q": "How do I know if it is thrush?",
+      "a": "You cannot tell reliably at home. If the rash does not clear or gets worse, see a health visitor or GP, who may prescribe an antifungal cream if they suspect thrush."
+    },
+    {
+      "q": "When should I worry about nappy rash?",
+      "a": "See a health visitor or GP if it does not go away, worsens or spreads, if your baby has a high temperature or seems very uncomfortable."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NHS: Nappy rash",
+      "url": "https://www.nhs.uk/baby/caring-for-a-newborn/nappy-rash/"
+    }
+  ],
+  "related": [
+    "care/nappy-changing",
+    "newborn",
+    "baby-diary"
+  ],
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "slug": "blog/nappy-rash-causes-treatment",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1573662012516-5cb4399006e7",
+    "alt": "A cloth nappy with a red owl print",
+    "credit": "Laura Ohlman",
+    "creditUrl": "https://unsplash.com/@ohlmanphotography"
+  }
+}
