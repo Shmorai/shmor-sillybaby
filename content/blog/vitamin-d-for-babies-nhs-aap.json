@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "updated": "2026-12-04",
+  "slug": "blog/vitamin-d-for-babies-nhs-aap",
+  "type": "post",
+  "title": "Vitamin D for Babies: NHS and AAP Advice Explained",
+  "description": "Does your baby need vitamin D drops? NHS and AAP advice for breastfed and formula-fed babies, doses (8.5–10 µg or 400 IU), and how to give them safely.",
+  "eyebrow": "Feeding · Vitamins",
+  "h1": "Vitamin D for babies: who needs drops, how much, and what the NHS and AAP say",
+  "intro": "Winter is a good time to check the vitamin D drops in your cupboard. Short days mean little sunshine, and official guidance in both the UK and the US recommends supplements for many babies. The details differ between the two countries, so here is a clear side-by-side of what the NHS and the American Academy of Pediatrics (AAP) advise. This is general information, not medical advice: ask your health visitor, pharmacist or paediatrician what is right for your baby.",
+  "cardText": "Do babies need vitamin D drops? What the NHS and AAP recommend for breastfed and formula-fed babies.",
+  "keywords": [
+    "vitamin d for babies",
+    "baby vitamin d drops",
+    "do breastfed babies need vitamin d",
+    "vitamin d formula fed baby",
+    "nhs vitamin d babies 8.5 to 10 micrograms",
+    "aap vitamin d 400 iu infants",
+    "when to start vitamin d baby",
+    "healthy start vitamin drops",
+    "vitamin d toddler uk",
+    "vitamin d for newborns"
+  ],
+  "sections": [
+    {
+      "h2": "What the NHS recommends (UK)",
+      "html": "<p>The NHS advises that <strong>breastfed babies from birth to 1 year</strong> are given a daily supplement containing <strong>8.5 to 10 micrograms of vitamin D</strong>. This applies whether or not the mother takes a vitamin D supplement herself.</p><p>Babies who have <strong>more than 500ml (about a pint) of infant formula a day</strong> should not be given vitamin supplements, because formula is fortified with vitamins. From age 1 to 4, the NHS says children should be given a daily supplement containing <strong>10 micrograms</strong> of vitamin D. More broadly, the government recommends that all children aged <strong>6 months to 5 years</strong> take a daily supplement containing vitamins A, C and D (unless they are having more than 500ml of formula a day).</p>"
+    },
+    {
+      "h2": "What the AAP recommends (US)",
+      "html": "<p>The AAP, through HealthyChildren.org, recommends <strong>400 IU of vitamin D a day for babies under 12 months</strong>. For breastfed and partially breastfed babies it should start in the first few days of life. Formula-fed babies need a supplement unless they are drinking about <strong>32 oz of formula a day</strong>. For toddlers, older children and adolescents the AAP figure is <strong>600 IU a day</strong> from food and supplements combined.</p><p>The AAP suggests liquid vitamin D for babies, and notes that with some products one drop provides 400 IU while others need ½ to 1 mL. Always check the label of the exact product you buy.</p>"
+    },
+    {
+      "h2": "Why the UK and US numbers look different",
+      "html": "<p>Micrograms and IU are different units: for vitamin D, 10 micrograms equals 400 IU, so the daily amounts for breastfed babies are in line. The formula thresholds differ because each country sets its own cut-off: the NHS uses 500ml (about 17 fl oz) while the AAP uses 32 oz. If you are in between, or your baby has a mix of breast milk and formula, ask your health visitor or paediatrician which applies. Our guides to <a href=\"/feeding/breastfeeding/\">breastfeeding</a> and <a href=\"/feeding/formula-and-bottle-feeding/\">formula and bottle feeding</a> cover feeding basics.</p>"
+    },
+    {
+      "h2": "How to give vitamin D drops safely",
+      "html": "<ul><li><strong>Follow the dose on the label.</strong> More is not better; the NHS says to follow the dose on the label.</li><li><strong>Do not double up.</strong> The NHS says not to give two supplements at once. For example, cod liver oil also contains vitamins A and D, so do not combine it with vitamin drops. One supplement is enough if it provides the recommended vitamin D dose.</li><li><strong>Keep drops out of reach.</strong> The AAP advises keeping vitamin D supplements out of children's reach.</li><li><strong>Make it a routine</strong> by pairing it with a feed or bath, and note it in the <a href=\"/baby-diary/\">baby diary</a> if you keep one.</li></ul><p>Ask a pharmacist which product suits your child, especially if it contains other vitamins or ingredients.</p>"
+    },
+    {
+      "h2": "Free vitamins and who to ask",
+      "html": "<p>In the UK you can get free vitamin drops if you qualify for the Healthy Start scheme. Your health visitor can advise on drops and where to get them. The AAP says that babies and children with certain conditions or on some long-term medicines may need higher doses, so talk to your paediatrician if that applies. For wider winter advice see our <a href=\"/blog/winter-baby-care/\">winter baby care guide</a> and the <a href=\"/health/\">health hub</a>. If you are worried about your baby's health, call your GP or NHS 111 in the UK, or your paediatrician in the US. In an emergency call 999 (UK), 911 (US) or 112 (EU).</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do breastfed babies need vitamin D?",
+      "a": "Yes, according to both the NHS and the AAP. The NHS advises 8.5 to 10 micrograms a day from birth; the AAP advises 400 IU a day starting in the first few days of life."
+    },
+    {
+      "q": "Does formula-fed baby need vitamin D drops?",
+      "a": "Often not at larger volumes. The NHS says babies having more than 500ml of formula a day should not be given supplements, while the AAP says a supplement is needed unless the baby drinks about 32 oz a day."
+    },
+    {
+      "q": "Can I give my baby cod liver oil as well as vitamin drops?",
+      "a": "No. The NHS says not to give two supplements at once because cod liver oil also contains vitamins A and D. One supplement is enough if it gives the recommended vitamin D dose."
+    },
+    {
+      "q": "How much vitamin D does a toddler need?",
+      "a": "The NHS recommends 10 micrograms a day for children aged 1 to 4. The AAP recommends 600 IU a day for toddlers and older children from food and supplements together."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NHS: Vitamins for children",
+      "url": "https://www.nhs.uk/baby/weaning-and-feeding/vitamins-for-children/"
+    },
+    {
+      "title": "HealthyChildren.org (AAP): Vitamin D on the double",
+      "url": "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/vitamin-d-on-the-double.aspx"
+    }
+  ],
+  "related": [
+    "feeding",
+    "newborn"
+  ],
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Anty-colic_bottle.jpg/1920px-Anty-colic_bottle.jpg",
+    "alt": "A baby feeding bottle",
+    "credit": "MOs810 / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Anty-colic_bottle.jpg"
+  }
+}

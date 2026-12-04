@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18",
+  "updated": "2026-12-04",
   "slug": "care",
   "nav": "Care",
   "navOrder": 6,
@@ -54,12 +54,28 @@
     {
       "h2": "Little jobs, quick tips",
       "html": "<ul><li><strong>Nails:</strong> use baby nail clippers or a nail file when your baby is sleepy or feeding.</li><li><strong>Sun:</strong> keep babies under 6 months out of direct sunlight (NHS); older babies need shade, hats and sunscreen of at least SPF 30 with 4 or 5 star UVA protection.</li><li><strong>Dummies (pacifiers):</strong> if you use one, don't dip it in anything sweet and keep it clean. If breastfeeding, wait until feeding is well established.</li><li><strong>Hand washing:</strong> wash hands after nappy changes and before preparing feeds.</li></ul>"
+    },
+    {
+      "h2": "Safety basics for every care routine",
+      "html": "<p>Whatever the job, a few rules from the NHS cover most of baby care. <strong>Never leave your baby alone in the bath, even for a second</strong>: babies can drown very quickly in just a few centimetres of water, and only an adult should supervise, never an older child. The NHS also notes that RoSPA recommends against baby bath seats, which can come away from the bath. For washing, add cold water first, then hot, mix well and test with your wrist or elbow; the water should be warm, not hot.</p><p>For skin, use only water or a liquid cleanser suitable for babies, and check that any oils or lotions are suitable for babies. Never use cotton buds to clean inside your baby's ears. Our <a href=\"/care/bathing-your-baby/\">bathing guide</a> has the full routine.</p>"
     }
   ],
   "faqs": [
     {
       "q": "How often should I bath my baby?",
       "a": "The NHS says you don’t need to bath your baby every day; 2 or 3 times a week is fine, with a top-and-tail wash on other days."
+    },
+    {
+      "q": "Should I use cotton buds on my baby's ears?",
+      "a": "No. The NHS says never to use cotton buds to clean inside your baby's ears. Only clean the outer ear."
+    },
+    {
+      "q": "Is it safe to leave my baby in the bath for a moment?",
+      "a": "No. The NHS says never to leave your baby alone in the bath, even for a second, because babies can drown very quickly in just a few centimetres of water."
+    },
+    {
+      "q": "How do I check the bath water temperature?",
+      "a": "The NHS says the water should be warm, not hot. Add cold water first, then hot, mix well and test it with your wrist or elbow."
     }
   ],
   "sources": [
