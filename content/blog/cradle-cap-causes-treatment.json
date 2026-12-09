@@ -1,0 +1,80 @@
+{
+  "title": "Cradle Cap: What Helps and When to Get Advice",
+  "description": "Cradle cap is harmless and common in babies. What it looks like, gentle home care from the NHS and AAD, what to avoid and when to see a pharmacist or GP.",
+  "eyebrow": "Care · Skin",
+  "h1": "Cradle cap: what it is, what helps and when to ask for advice",
+  "intro": "Greasy, flaky patches on your baby's scalp can look worrying, but cradle cap is common and harmless. The NHS says it usually clears up on its own within a few months. Here is what it is, how to care for it gently and the signs to check with a professional. This is general information, not medical advice.",
+  "cardText": "Flaky, greasy scalp? Gentle care for cradle cap and when to ask a pharmacist, GP or health visitor.",
+  "keywords": [
+    "cradle cap",
+    "cradle cap treatment",
+    "cradle cap baby",
+    "how to get rid of cradle cap",
+    "cradle cap oil",
+    "cradle cap shampoo",
+    "baby scalp flakes",
+    "cradle cap causes",
+    "when does cradle cap go away"
+  ],
+  "sections": [
+    {
+      "h2": "What cradle cap looks like",
+      "html": "<p>The NHS describes cradle cap as greasy, scaly patches mainly on the scalp and face, and sometimes in the nappy area or skin creases. It isn't itchy or painful and doesn't bother your baby, and it can't be caught from other babies. The cause isn't clear. Our <a href=\"/blog/nappy-rash-causes-treatment/\">nappy rash guide</a> covers the other common baby skin problem.</p>"
+    },
+    {
+      "h2": "Gentle things you can do at home",
+      "html": "<ul><li>Lightly massage an emollient (moisturiser) or coconut oil into the scalp to loosen the scales, says the NHS.</li><li>Gently brush the scalp with a soft brush, then wash with baby shampoo.</li><li>The American Academy of Dermatology (AAD) says washing about every other day can soften the scale, and that a soft baby brush or comb can help.</li><li>If scales appear elsewhere, bathe regularly using water and an emollient rather than soap. See our <a href=\"/care/bathing-your-baby/\">bathing guide</a>.</li></ul><p>Hair may come away with the scales. It will grow back.</p>"
+    },
+    {
+      "h2": "What to avoid",
+      "html": "<ul><li><strong>Don't pick or scratch the crusts.</strong> The NHS and AAD both warn this can lead to infection.</li><li><strong>Skip olive oil and peanut oil</strong>: the NHS says olive oil may not suit skin, and peanut oil carries an allergy risk.</li><li><strong>Avoid soap, adult shampoos and fragranced products</strong> on baby skin.</li></ul>"
+    },
+    {
+      "h2": "How long does cradle cap last?",
+      "html": "<p>The NHS says it usually clears within a few months, and the AAD says it tends to improve by 6 to 12 months of age. A few weeks of gentle care without improvement is a reason to ask for advice, not to try stronger products yourself.</p>"
+    },
+    {
+      "h2": "When to get help",
+      "html": "<p>A pharmacist can suggest a scalp emollient, unperfumed baby shampoo and nappy-area barrier cream. The NHS says to see a GP (non-urgently) if the cradle cap doesn't improve after a few weeks of treatment, covers your baby's whole body, or if crusts bleed, leak fluid or look swollen, as these can signal infection or another condition such as eczema. Your health visitor can also check, and call NHS 111 or your paediatrician if you're worried. The AAD adds to seek care for a rash that spreads beyond the hair, hair loss, or a foul smell. See our <a href=\"/health/\">health hub</a> for other concerns.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is cradle cap harmful to my baby?",
+      "a": "No. The NHS says it is harmless, not itchy or painful, and usually clears up within a few months."
+    },
+    {
+      "q": "Can I use olive oil for cradle cap?",
+      "a": "The NHS advises against olive oil because it may not be suitable for skin, and against peanut oil because of allergy risk. Use an emollient or coconut oil instead."
+    },
+    {
+      "q": "When should I see a doctor about cradle cap?",
+      "a": "If it doesn't improve after a few weeks, spreads over the body, or the skin bleeds, leaks fluid or looks swollen, speak to a GP or paediatrician."
+    }
+  ],
+  "sources": [
+    {
+      "title": "NHS: Cradle cap",
+      "url": "https://www.nhs.uk/conditions/cradle-cap/"
+    },
+    {
+      "title": "American Academy of Dermatology: How to treat cradle cap",
+      "url": "https://aad.org/public/everyday-care/hair-scalp-care/scalp/treat-cradle-cap"
+    }
+  ],
+  "date": "2026-12-09",
+  "updated": "2026-12-09",
+  "slug": "blog/cradle-cap-causes-treatment",
+  "type": "post",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1609220361664-a5cd02bc7345",
+    "alt": "A baby sitting in a bath",
+    "credit": "Nathan Dumlao",
+    "creditUrl": "https://unsplash.com/@nate_dumlao"
+  },
+  "related": [
+    "care/bathing-your-baby",
+    "health",
+    "blog/nappy-rash-causes-treatment"
+  ]
+}
