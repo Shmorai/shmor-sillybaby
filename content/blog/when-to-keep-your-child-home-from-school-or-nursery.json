@@ -1,0 +1,85 @@
+{
+  "slug": "blog/when-to-keep-your-child-home-from-school-or-nursery",
+  "type": "post",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "title": "When to Keep Your Child Home From School or Nursery",
+  "description": "When to keep your child home from school or nursery: UKHSA exclusion periods for chickenpox, sickness bugs and scarlet fever, plus CDC's fever-free rule.",
+  "h1": "When to keep your child home from school or nursery: UK and US rules of thumb",
+  "eyebrow": "Health · School and nursery",
+  "intro": "Winter brings colds, tummy bugs and a daily dilemma: is this child well enough to go in? Official guidance gives clear exclusion periods for some illnesses and a simple 24-hour rule for others. Here is what UKHSA and the CDC say, and when to skip the guesswork and call a professional. This is general information, not medical advice. If you are worried about your child, speak to your GP, health visitor, paediatrician or NHS 111 (UK), and call 999 or 911 in an emergency.",
+  "cardText": "Clear official rules on when a child should stay home from school or nursery, from UKHSA and the CDC.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1595182747080-3b43712dd27d",
+    "alt": "A young girl riding a bicycle outdoors on a sunny day",
+    "credit": "Amber Faust",
+    "creditUrl": "https://unsplash.com/@amberfaust"
+  },
+  "keywords": [
+    "when to keep child home from school",
+    "how long off school with chickenpox",
+    "school exclusion periods uk",
+    "how long off nursery with vomiting bug",
+    "diarrhoea and vomiting 48 hours school",
+    "scarlet fever how long off school",
+    "child fever when to go back to school",
+    "fever free 24 hours school",
+    "sick child daycare rules",
+    "is my child too ill for school"
+  ],
+  "sections": [
+    {
+      "h2": "The UK rule of thumb: exclusion periods for specific illnesses",
+      "html": "<p>The UK Health Security Agency (UKHSA) publishes exclusion periods for schools, nurseries and other settings. Where no period applies, it says infected children can attend and mix as usual. Examples from its table:</p><ul><li><strong>Chickenpox:</strong> stay away until 5 days after the rash first appears.</li><li><strong>Diarrhoea and vomiting:</strong> stay away until 2 days (48 hours) after symptoms stop.</li><li><strong>Flu:</strong> stay away until they are better and no longer have a temperature.</li><li><strong>Scarlet fever:</strong> stay away until 24 hours after starting antibiotics.</li><li><strong>Impetigo:</strong> stay away until all blisters have formed scabs, or 2 days after starting antibiotics.</li><li><strong>Scabies:</strong> for children aged 5 and under, or anyone who cannot follow the guidance, stay away until 24 hours after first treatment.</li></ul><p>Settings may follow these periods strictly, so check your school or nursery's policy and tell them the diagnosis.</p>"
+    },
+    {
+      "h2": "Illnesses where UKHSA says children don't need to stay off",
+      "html": "<p>Some common childhood illnesses have no exclusion period in the UKHSA table: <strong>hand, foot and mouth disease</strong>, <strong>head lice</strong>, <strong>slapped cheek</strong> and <strong>threadworms</strong>. A child can usually attend if they feel well enough, though a poorly child may simply need to rest. For respiratory illnesses such as RSV, UKHSA's advice is to stay away if symptoms are more than mild, for example a high temperature. Our guide to <a href=\"/blog/bronchiolitis-in-babies-rsv-signs/\">bronchiolitis and RSV</a> explains the warning signs in babies.</p>"
+    },
+    {
+      "h2": "The US rule of thumb: fever-free for 24 hours",
+      "html": "<p>The US Centers for Disease Control and Prevention (CDC) lists symptoms that mean a child should stay home from school: fever (including a fever with a new rash), vomiting more than twice in the preceding 24 hours, diarrhoea that causes accidents or is bloody, draining skin sores that cannot be covered, and respiratory virus symptoms that are worsening or not improving.</p><p>To go back, the CDC says the child should not have had a fever (without using fever-reducing medicine) for at least 24 hours, vomiting should have resolved overnight with the child able to hold down food and liquids in the morning, and respiratory symptoms should be getting better overall for at least 24 hours. Child care centres and individual schools may set stricter rules, so ask yours.</p>"
+    },
+    {
+      "h2": "When it's not about school rules at all",
+      "html": "<p>Whether or not a rule says they can attend, a child who is clearly unwell may need a doctor. Our <a href=\"/health/fever-in-babies-and-children/\">fever guide</a> covers when a temperature needs urgent help, and our <a href=\"/health/\">health hub</a> explains when to use emergency, urgent or routine care. Trust your instincts: if your child seems very sleepy, is struggling to breathe, will not drink or has a rash that doesn't fade, seek medical help straight away.</p>"
+    },
+    {
+      "h2": "Practical tips to make the call easier",
+      "html": "<ul><li><strong>Check the setting's policy</strong> and keep their phone number handy for early-morning calls.</li><li><strong>Note start times</strong> of fever, vomiting and rash so you can count 24 or 48 hours accurately. A <a href=\"/baby-diary/\">printable diary</a> helps.</li><li><strong>Don't send a child in on fever reducers</strong> alone. The CDC's rule is fever-free without medicine.</li><li><strong>Keep hands clean</strong> and ask visitors to stay away when unwell. See our <a href=\"/blog/christmas-visitors-and-newborns-germs/\">visitors and newborns post</a>, especially if there is a baby at home.</li></ul>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long should my child stay off school with a sickness bug?",
+      "a": "UKHSA says to stay away until 2 days (48 hours) after the last episode of diarrhoea or vomiting. The CDC says vomiting should have resolved overnight and the child can hold down food and liquids in the morning."
+    },
+    {
+      "q": "How long off school with chickenpox?",
+      "a": "UKHSA says stay away until 5 days after the rash first appears."
+    },
+    {
+      "q": "Can my child go to school with head lice or hand, foot and mouth?",
+      "a": "UKHSA lists no exclusion period for either, so a child who feels well can usually attend. Check your school's policy and tell them if there is an outbreak."
+    },
+    {
+      "q": "When can my child return after a fever?",
+      "a": "The CDC says at least 24 hours without a fever and without fever-reducing medicine. UKHSA says for flu, stay away until better and no longer have a temperature."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UKHSA: Public health exclusion periods in children and young people's settings",
+      "url": "https://www.gov.uk/government/publications/health-protection-in-schools-and-other-childcare-facilities/public-health-exclusion-periods-in-children-and-young-peoples-settings"
+    },
+    {
+      "title": "CDC: When students or staff are sick",
+      "url": "https://www.cdc.gov/children-and-school-preparedness/php/interventions/when-students-or-staff-are-sick.html"
+    }
+  ],
+  "related": [
+    "health",
+    "school-age",
+    "health/fever-in-babies-and-children"
+  ]
+}
